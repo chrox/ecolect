@@ -1,3 +1,5 @@
+
+
 介绍
 =======
 
@@ -17,7 +19,7 @@ Ecolect是应用Scrapy爬虫框架编写的环评信息收集程序，可根据�
 ==============
 
 启动redis和mongodb数据库服务后，
-在ecolect根目录下运行：
+在ecolect根目录下准备`data/static_sites.txt`后运行：
 ```
     ./init_static_sites.py
     ./init_start_urls.py
